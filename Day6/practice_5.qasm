@@ -1,9 +1,9 @@
+//5. Build a fair quantum coin:50% ..0  and 50%..1..
+
 OPENQASM 3.0;
 include "stdgates.inc";
 
 qubit[1] q;
 bit[1] c;
 
-y q[0];
-
-c=measure q;
+h q[0];
