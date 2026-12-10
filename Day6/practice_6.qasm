@@ -1,10 +1,9 @@
+//6. Apply Y to |0> .how it is differnt from X.
+
 OPENQASM 3.0;
 include "stdgates.inc";
 
 qubit[1] q;
 bit[1] c;
 
-h q[0];
-h q[0];
-
-c=measure q;
+y q[0];
